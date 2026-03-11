@@ -1,0 +1,20 @@
+# Secrets (real values - examples are tracked)
+**/secrets.sh
+!**/secrets.sh.example
+
+# Runtime state and logs
+**/state/
+**/logs/
+
+# Deployment files with secrets
+private-services-updates/docker-compose.yml
+private-services-updates/immich.env
+
+# Claude Code local settings
+.claude/
+
+# Editor/OS
+*.swp
+*.swo
+*~
+.DS_Store
